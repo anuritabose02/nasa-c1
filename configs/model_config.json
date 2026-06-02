@@ -1,0 +1,9 @@
+{
+  "seq_len": 30,
+  "input_dim": 14,
+  "hidden_dim": 24,
+  "latent_dim": 24,
+  "num_layers": 3,
+  "num_classes": 4,
+  "embed_dim": 8
+}
